@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Keep everything in res (*.obj above is meant for compiler output, but here it ignored the 3D models)
+!/res/**
