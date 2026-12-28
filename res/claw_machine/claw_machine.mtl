@@ -1,0 +1,27 @@
+# Claw Machine by hamdanbasri (Sketchfab), CC BY 4.0
+newmtl palette
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 32
+d 1
+illum 2
+map_Kd palette.png
+
+newmtl glass
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 32
+d 0.15
+illum 2
+map_Kd palette.png
+
+newmtl floor
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.2 0.2 0.2
+Ns 32
+d 1
+illum 2
+map_Kd floor.png
